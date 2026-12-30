@@ -60,6 +60,13 @@ links:
       title: "Podcast: Schmerzenssache"
       target: "_blank"
   - link:
+      icon: "fa-solid fa-books"
+      text: "Dickkopfschmerzen – ein Un-Ratgeber zum Leben mit chronischen Schmerzen"
+      url: "https://dickkopfschmerzen.de"
+      alt: "Buch: Dickkopfschmerzen"
+      title: "Buch: Dickkopfschmerzen"
+      target: "_blank"
+  - link:
       icon: "fa-brands fa-youtube"
       text: "Reaction: ARD-Beitrag über chronischen Schmerz (für den ich interviewt wurde)"
       url: "https://youtu.be/o8lEB1IBzWk"
