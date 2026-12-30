@@ -60,7 +60,7 @@ links:
       title: "Podcast: Schmerzenssache"
       target: "_blank"
   - link:
-      icon: "fa-solid fa-books"
+      icon: "fa-solid fa-book"
       text: "Dickkopfschmerzen – ein Un-Ratgeber zum Leben mit chronischen Schmerzen"
       url: "https://dickkopfschmerzen.de"
       alt: "Buch: Dickkopfschmerzen"
